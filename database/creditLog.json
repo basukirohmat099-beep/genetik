@@ -376,5 +376,12 @@
     "amount": 5,
     "reason": "Kredit awal (user baru)",
     "at": "2026-12-05T05:28:48.140Z"
+  },
+  {
+    "userId": 8458577526,
+    "type": "earn",
+    "amount": 10000,
+    "reason": "Redeem voucher",
+    "at": "2026-12-05T06:24:20.368Z"
   }
 ]
