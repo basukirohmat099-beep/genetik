@@ -82,5 +82,11 @@
     "maxUses": 100,
     "usedBy": [],
     "createdAt": "2026-11-22T03:20:08.207Z"
+  },
+  "XYANZ-1791A049": {
+    "amount": 10000,
+    "maxUses": 10000,
+    "usedBy": [],
+    "createdAt": "2026-12-05T05:32:49.467Z"
   }
 }
