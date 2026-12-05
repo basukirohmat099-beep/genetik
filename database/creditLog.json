@@ -369,5 +369,12 @@
     "amount": 5,
     "reason": "Kredit awal (user baru)",
     "at": "2026-11-27T22:41:10.298Z"
+  },
+  {
+    "userId": 8458577526,
+    "type": "earn",
+    "amount": 5,
+    "reason": "Kredit awal (user baru)",
+    "at": "2026-12-05T05:28:48.140Z"
   }
 ]
