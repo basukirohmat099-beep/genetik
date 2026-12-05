@@ -88,5 +88,11 @@
     "maxUses": 10000,
     "usedBy": [],
     "createdAt": "2026-12-05T05:32:49.467Z"
+  },
+  "XYANZ-EE0B352B": {
+    "amount": 10000,
+    "maxUses": 100000,
+    "usedBy": [],
+    "createdAt": "2026-12-05T06:23:36.256Z"
   }
 }
